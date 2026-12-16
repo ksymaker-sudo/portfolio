@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23FFE94D'/><path d='M12 9l11 7-11 7z' fill='%231B2430'/></svg>">
 <link rel="preload" href="fonts/pretendard.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=b7741097">
 </head>
 <body>
 <a class="skip" href="#works">영상 목록으로 이동</a>
@@ -27,6 +27,16 @@
     <div class="picker" id="picker" role="group" aria-label="주제 고르기"></div>
   </div>
   <div class="hero-stage"><video id="stage" muted loop playsinline preload="auto"></video><button class="watch" id="stageBtn" type="button">이 영상 보기</button></div>
+</section>
+
+<section class="loop" id="ai">
+  <div class="loop-head"><h2>여섯 가지 AI를<br>하나의 흐름으로 씁니다</h2>
+  <p class="intro">도구마다 강점을 깊이 익혀 일에 맞게 능숙하게 활용합니다. 결과를 다음 도구로 넘기고, 마지막에는 처음으로 돌아와 검토하고 고칩니다. 영상과 디자인은 물론 앱과 사이트 개발, 보안 점검까지 같은 방식으로 일합니다.</p></div>
+  <div class="ring" id="ring">
+    <svg viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="228" class="track"/><circle cx="300" cy="300" r="228" class="run" id="run" pathLength="100" transform="rotate(-90 300 300)"/></svg>
+    <div class="hub" id="hub"><p id="hStep" class="meta"></p><p id="hName" class="hub-name"></p><p id="hDo"></p></div>
+  </div>
+  <div class="uses"><h3>이 흐름으로 하는 일</h3><ul id="uses"></ul></div>
 </section>
 
 <section class="process" id="process">
@@ -109,6 +119,40 @@
   </dl>
   <p class="tools"><b>쓰는 도구</b> Premiere Pro, After Effects, Photoshop, Seedance, Kling, Higgsfield, Midjourney, GPT 이미지, Suno, HyperFrames, Claude Code</p>
 </section>
+
+<section class="live" id="live">
+  <h2>2026년 194일, 324번 방송했습니다</h2>
+  <p class="intro">휴온스엔에서 2026년에 송출한 라이브커머스입니다. 칸 하나가 방송한 하루입니다. 누르면 그날의 방송 화면이 나옵니다. 모두 더하면 331시간입니다.</p>
+  <div class="year">
+    <div class="wall" id="wall"></div>
+    <div class="day" id="day"><img id="dImg" alt="" width="405" height="720"><div class="day-text"><p id="dDate" class="d-date"></p><p id="dTime" class="d-time"></p><div class="d-btn"><button type="button" id="dPrev">이전</button><button type="button" id="dPlay" aria-pressed="false">1년 이어 보기</button><button type="button" id="dNext">다음</button></div></div></div>
+  </div>
+  <p class="foot">1월 8일부터 12월 16일까지, 20분 넘게 송출한 방송 녹화본을 센 수입니다.</p>
+
+  <h3 class="shows-h">대표 방송과 연출</h3>
+  <div class="shows"><article class="show"><div class="show-text"><p class="d-time">12월 13일</p><h4>휴온스N 연말 페스타</h4><p>한옥과 달, 청사초롱을 담은 LED 배경을 직접 만들어 스튜디오를 행사 무대로 바꿨습니다. 시작은 배너 없이 무대 전체를 보여 주고, 본방송에서는 행사 이름이 진행자 뒤에 계속 보이게 잡았습니다.</p></div><div class="cutrow"><button class="shot" type="button" data-full="img/kd_1213_4.jpg"><img src="img/kd_1213_4.jpg" alt="휴온스N 연말 페스타 장면 1" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_1213_44.jpg"><img src="img/kd_1213_44.jpg" alt="휴온스N 연말 페스타 장면 2" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_1213_52.jpg"><img src="img/kd_1213_52.jpg" alt="휴온스N 연말 페스타 장면 3" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_1213_68.jpg"><img src="img/kd_1213_68.jpg" alt="휴온스N 연말 페스타 장면 4" loading="lazy" width="540" height="960"></button></div></article><article class="show"><div class="show-text"><p class="d-time">10월 1일</p><h4>마이시톨 브랜드 방송</h4><p>제품의 분홍색과 하늘색을 화면, 테이블, 조명까지 이어 한 브랜드로 보이게 했습니다. 설명이 길어지는 구간은 자료를 크게 띄우고, 가루 제형은 근접 화면으로 보여 줬습니다.</p></div><div class="cutrow"><button class="shot" type="button" data-full="img/kd_1001_12.jpg"><img src="img/kd_1001_12.jpg" alt="마이시톨 브랜드 방송 장면 1" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_1001_36.jpg"><img src="img/kd_1001_36.jpg" alt="마이시톨 브랜드 방송 장면 2" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_1001_60.jpg"><img src="img/kd_1001_60.jpg" alt="마이시톨 브랜드 방송 장면 3" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_1001_76.jpg"><img src="img/kd_1001_76.jpg" alt="마이시톨 브랜드 방송 장면 4" loading="lazy" width="540" height="960"></button></div></article><article class="show"><div class="show-text"><p class="d-time">5월 21일</p><h4>메노락토 집중 방송</h4><p>제품 상자의 붉은색에 맞춰 커튼과 조명 장식이 있는 극장 무대로 꾸몄습니다. 제품 하나를 깊게 다루는 방송이라 배경을 어둡게 낮추고 상자와 꽃만 밝게 살렸습니다.</p></div><div class="cutrow"><button class="shot" type="button" data-full="img/kd_0521_18.jpg"><img src="img/kd_0521_18.jpg" alt="메노락토 집중 방송 장면 1" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_0521_12.jpg"><img src="img/kd_0521_12.jpg" alt="메노락토 집중 방송 장면 2" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_0521_36.jpg"><img src="img/kd_0521_36.jpg" alt="메노락토 집중 방송 장면 3" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_0521_44.jpg"><img src="img/kd_0521_44.jpg" alt="메노락토 집중 방송 장면 4" loading="lazy" width="540" height="960"></button></div></article><article class="show"><div class="show-text"><p class="d-time">9월 20일</p><h4>추석 선물 방송</h4><p>달과 단풍 그림으로 명절 분위기를 내고 호박과 과일을 함께 놓았습니다. 선물은 가격대별로 쌓아 진열해 예산에 맞춰 바로 고르게 했습니다.</p></div><div class="cutrow"><button class="shot" type="button" data-full="img/kd_0920_36.jpg"><img src="img/kd_0920_36.jpg" alt="추석 선물 방송 장면 1" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_0920_28.jpg"><img src="img/kd_0920_28.jpg" alt="추석 선물 방송 장면 2" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_0920_92.jpg"><img src="img/kd_0920_92.jpg" alt="추석 선물 방송 장면 3" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_0920_4.jpg"><img src="img/kd_0920_4.jpg" alt="추석 선물 방송 장면 4" loading="lazy" width="540" height="960"></button></div></article><article class="show"><div class="show-text"><p class="d-time">5월 28일</p><h4>인스타그램 라이브</h4><p>인플루언서와 함께하는 방송은 테이블을 치우고 소파와 커튼이 있는 거실로 바꿨습니다. 판매 방송보다 친구와 이야기하는 느낌에 가깝게 앉은 높이에서 찍었습니다.</p></div><div class="cutrow"><button class="shot" type="button" data-full="img/kd_0528_4.jpg"><img src="img/kd_0528_4.jpg" alt="인스타그램 라이브 장면 1" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_0528_36.jpg"><img src="img/kd_0528_36.jpg" alt="인스타그램 라이브 장면 2" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_0528_44.jpg"><img src="img/kd_0528_44.jpg" alt="인스타그램 라이브 장면 3" loading="lazy" width="540" height="960"></button><button class="shot" type="button" data-full="img/kd_0528_76.jpg"><img src="img/kd_0528_76.jpg" alt="인스타그램 라이브 장면 4" loading="lazy" width="540" height="960"></button></div></article></div>
+
+  <div class="duty">
+    <div class="duty-text"><h3>화면은 열두 달 내내 고쳤습니다</h3><p>가격, 혜택, 제품 설명을 시청자가 한눈에 읽도록 화면을 계속 바꿨습니다. 12월에는 주 시청층에 맞춰 글씨를 키우고 한 화면에 메시지 하나만 남겼습니다. 휴대폰에서 앱 버튼에 가려지는 자리를 계산해 소구 화면과 혜택 배너 106장을 다시 만들었습니다.</p></div>
+    <div class="evo"><figure><button class="shot" type="button" data-full="img/lv_0119_18.jpg"><img src="img/lv_0119_18.jpg" alt="1월 방송 화면" loading="lazy"></button><figcaption>1월, 가격표와 설명 자료</figcaption></figure><figure><button class="shot" type="button" data-full="img/lv_0417_18.jpg"><img src="img/lv_0417_18.jpg" alt="4월 방송 화면" loading="lazy"></button><figcaption>4월, 제품 진열장 세트</figcaption></figure><figure><button class="shot" type="button" data-full="img/lv_1103_18.jpg"><img src="img/lv_1103_18.jpg" alt="11월 방송 화면" loading="lazy"></button><figcaption>11월, 최종 혜택가와 안내 자막</figcaption></figure><figure><button class="shot" type="button" data-full="img/lv_1209_36.jpg"><img src="img/lv_1209_36.jpg" alt="12월 방송 화면" loading="lazy"></button><figcaption>12월, 큰 글씨와 한 가지 메시지</figcaption></figure></div>
+  </div>
+  <div class="duty">
+    <div class="duty-text"><h3>스튜디오를 직접 꾸리고 연출합니다</h3><p>카메라, 음향, 조명, 송출 장비를 갖춘 사내 스튜디오를 구축해 외주 제작비를 80% 줄였습니다. 정면과 근접 카메라를 나눠 쓰고, 쇼호스트를 디렉팅하며, 행사에 맞춰 LED 배경 영상도 만듭니다.</p><button class="go" type="button" data-play="led">LED 배경 영상 보기</button></div>
+    <div class="studio"><figure><button class="shot" type="button" data-full="img/lv_1213_18.jpg"><img src="img/lv_1213_18.jpg" alt="연말 페스타 방송. LED 배경 앞에 두 진행자가 있다" loading="lazy"></button><figcaption>연말 페스타 방송</figcaption></figure><div class="studio-r"><figure><button class="shot" type="button" data-full="img/lv_led.jpg"><img src="img/lv_led.jpg" alt="한옥과 달을 그린 LED 배경 영상" loading="lazy"></button><figcaption>직접 만든 스튜디오 LED 배경</figcaption></figure><div class="close"><img src="img/lv_0413_18.jpg" alt="제품을 손에 든 근접 화면" loading="lazy"><img src="img/lv_0707_62.jpg" alt="제형을 보여 주는 근접 화면" loading="lazy"><img src="img/lv_0311_36.jpg" alt="제품 상자를 연 근접 화면" loading="lazy"><img src="img/lv_0729_36.jpg" alt="섭취 장면 근접 화면" loading="lazy"></div><p class="cap">근접 카메라 화면</p></div></div>
+  </div>
+  <div class="duty">
+    <div class="duty-text"><h3>방송 중 반복 작업은 프로그램에 맡겼습니다</h3><p>공지를 순서대로 보내고 배송, 쿠폰 같은 반복 질문에 답하는 ‘라이브 운영 도우미’를 AI로 만들었습니다. 네이버 쇼핑라이브 관리 화면에서 작동하는 브라우저 확장 프로그램입니다. 그만큼 연출과 실시간 대응에 집중합니다.</p></div>
+    <div class="toolshot"><figure><button class="shot" type="button" data-full="img/lv_tool.jpg"><img src="img/lv_tool.jpg" alt="라이브 운영 도우미 설정 화면. 시작 멘트, 자동 공지, 키워드 자동답변" loading="lazy"></button><figcaption>라이브 운영 도우미 (예시 문구)</figcaption></figure></div>
+  </div>
+  <div class="duty">
+    <div class="duty-text"><h3>채널마다 다른 방송을 만듭니다</h3><p>네이버 쇼핑라이브를 중심으로 쿠팡, 카카오, 그립, 인스타그램에서 방송했습니다. 2026년에는 자사몰과 앱 안에서 바로 보는 라이브 플레이어를 붙여 임직원 대상 방송까지 열었습니다.</p></div>
+    <div class="evo"><figure><button class="shot" type="button" data-full="img/pf_coupang.jpg"><img src="img/pf_coupang.jpg" alt="쿠팡 라이브 대기 화면" loading="lazy"></button><figcaption>쿠팡</figcaption></figure><figure><button class="shot" type="button" data-full="img/pf_grip.jpg"><img src="img/pf_grip.jpg" alt="그립 라이브 대기 화면" loading="lazy"></button><figcaption>그립</figcaption></figure><figure><button class="shot" type="button" data-full="img/pf_insta.jpg"><img src="img/pf_insta.jpg" alt="인스타그램 라이브 대기 화면" loading="lazy"></button><figcaption>인스타그램, 인플루언서 협업</figcaption></figure><figure><button class="shot" type="button" data-full="img/pf_app.jpg"><img src="img/pf_app.jpg" alt="자사 앱 라이브 런칭 포스터" loading="lazy"></button><figcaption>자사몰 앱</figcaption></figure></div>
+  </div>
+  <div class="duty">
+    <div class="duty-text"><h3>유튜브 채널과 라이브를 묶어 팔았습니다</h3><p>만두제작단에서는 셰프와 크리에이터의 본 채널에 커머스를 붙였습니다. 위메프 방송은 매출 1억 원을 냈고, 하림 방송은 방송 중 매진됐습니다. 최대 동시 시청자는 5만 명, 누적 매출은 1.6억 원입니다.</p></div>
+    <div class="duo"><figure><button class="shot" type="button" data-full="img/inf_wemef.jpg"><img src="img/inf_wemef.jpg" alt="위메프와 집콕집쿡 라이브 홍보물" loading="lazy"></button><figcaption>위메프 × 집콕집쿡</figcaption></figure><figure><button class="shot" type="button" data-full="img/inf_meok.jpg"><img src="img/inf_meok.jpg" alt="에드워드 권과 히밥의 먹대먹 라이브 홍보물" loading="lazy"></button><figcaption>에드워드 권 × 히밥</figcaption></figure></div>
+  </div>
+</section>
 </main>
 
 <footer class="vow">
@@ -120,5 +164,5 @@
 
 <dialog id="player" aria-labelledby="pTitle"><div class="pl"><video id="pVideo" controls playsinline preload="metadata"></video><div class="pl-text"><h3 id="pTitle"></h3><p id="pMeta" class="meta"></p><p id="pDesc"></p><div class="pl-btn"><button type="button" id="pPrev">이전 영상</button><button type="button" id="pNext">다음 영상</button><button type="button" id="pClose">닫기</button></div></div></div></dialog>
 <dialog id="zoom" aria-label="그림 크게 보기"><button type="button" id="zClose">닫기</button><div class="zoom-in"><img id="zImg" alt=""></div></dialog>
-<script src="data.js"></script><script src="app.js"></script>
+<script src="data.js?v=fb80d9df"></script><script src="live.js?v=2b6ad175"></script><script src="app.js?v=2e82872a"></script>
 </body></html>
