@@ -38,7 +38,7 @@ pick(0, true);
 CASES.forEach((c) => { const w = work(c.id);
   $("caseList").append(el("article", { className: "case" }, playBtn(c.id),
     el("div", {}, el("h3", { textContent: c.head }), el("p", { className: "kind", textContent: c.kind }), el("p", { className: "source" }, el("mark", { textContent: c.src })),
-      el("dl", {}, ...[...c.rows, ["영상", `${w.title}, ${time(w.sec)}`]].map(([k, v]) => el("div", {}, el("dt", { textContent: k }), el("dd", { textContent: v }))))))); });
+      el("dl", {}, ...[...c.rows, ["영상", `${w.title}, ${time(w.sec)}`]].map(([k, v]) => el("div", {}, el("dt", { textContent: k }), el("dd", { textContent: v })))), ...(c.cuts ? [el("div", { className: "cutrow" }, ...c.cuts.map((f, i) => { const b = el("button", { type: "button", className: "shot" }, el("img", { src: `img/${f}.jpg`, alt: `${w.title} 장면 ${i + 1}`, loading: "lazy", width: 540, height: 960 })); b.dataset.full = `img/${f}.jpg`; return b; }))] : [])))); });
 
 /* 전체 영상 */
 const cards = WORKS.map((w) => { const a = el("article", { className: "card" + (w.wide ? " wide" : "") }, playBtn(w.id), el("h3", { textContent: w.title }), el("p", { className: "meta", textContent: time(w.sec) })); a.dataset.kind = w.kind; return a; });
@@ -67,7 +67,7 @@ const AI = [
   ["higgsfield", "png", "힉스필드", "영상 생성", "카메라 움직임이 필요한 광고와 영상 컷을 만듭니다.", [1, 2]],
   ["suno", "png", "Suno AI", "음악", "뮤직비디오 노래와 배경음악을 만들어 편집으로 넘깁니다.", [1, 3]],
 ];
-const USES = [["기획과 대본", "컷 대본, 방송 원고, 광고 문구"], ["영상 제작", "드라마, 정보 영상, 광고"], ["디자인", "방송 화면, 배너, 광고 소재"], ["편집", "자막, 모션그래픽, 합성"], ["사이트 개발", "포트폴리오, 자사몰 이벤트 페이지"], ["앱 개발", "자사몰 앱 화면, 라이브 운영 도우미"], ["보안 점검", "공개 전 개인정보와 코드 확인"]];
+const USES = [["기획과 대본", "컷 대본, 방송 원고, 광고 문구"], ["영상 제작", "드라마, 정보 영상, 광고"], ["디자인", "방송 화면, 배너, 광고 소재"], ["편집", "자막, 모션그래픽, 합성"], ["사이트 개발", "임직원 복지몰, AI 관리자 페이지, 포트폴리오"], ["앱 개발", "자사몰 앱 화면, 라이브 운영 도우미"], ["보안 점검", "공개 전 개인정보와 코드 확인"]];
 const ring = $("ring"), useEls = USES.map(([t, v]) => { const n = el("li", {}, el("b", { textContent: t }), el("span", { textContent: v })); $("uses").append(n); return n; });
 const stops = AI.map(([id, ext, name], i) => { const r = (i / AI.length) * 2 * Math.PI - Math.PI / 2, b = el("button", { type: "button", className: "stop" }, el("img", { src: `img/ai/${id}.${ext}`, alt: "", width: 64, height: 64 }), el("span", { textContent: name })); b.style.left = 50 + 38 * Math.cos(r) + "%"; b.style.top = 50 + 38 * Math.sin(r) + "%"; if (i === 1 || i === 5) b.classList.add("up"); b.onclick = () => { held = true; $("hub").setAttribute("aria-live", "polite"); goAI(i); }; ring.append(b); return b; });
 let ai = -1, held = false, seen = false;
